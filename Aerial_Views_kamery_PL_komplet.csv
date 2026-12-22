@@ -1,0 +1,14 @@
+﻿url,description
+https://kamera.skoczow.pl/stream.m3u8,Polska – Skoczów
+https://hoktastream1.webcamera.pl/bielsko_cam_eea084/bielsko_cam_eea084.stream/chunks.m3u8,"Polska – Bielsko-Biała, kamera 1"
+https://hoktastream4.webcamera.pl/bielsko_cam_cb7ff1/bielsko_cam_cb7ff1.stream/chunks.m3u8,"Polska – Bielsko-Biała, kamera 2"
+https://hoktastream4.webcamera.pl/bielsko_cam_e25422/bielsko_cam_e25422.stream/chunks.m3u8,"Polska – Bielsko-Biała, kamera 3"
+https://streaming.euro.net.pl/streams/rynek/index.m3u8,"Polska – Cieszyn, Rynek"
+https://streaming.airmax.pl/wroclawpanorama/tracks-v1/mono.m3u8,"Polska – Wrocław, panorama"
+https://hoktastream1.webcamera.pl/wroclaw_przed_cam_16c68e/wroclaw_przed_cam_16c68e.stream/playlist.m3u8,"Polska – Wrocław, kamera przednia"
+https://hoktastream3.webcamera.pl/wadowice_cam_f87101/wadowice_cam_f87101.stream/playlist.m3u8,Polska – Wadowice
+https://hoktastream2.webcamera.pl/krakow_cam_702b61/krakow_cam_702b61.stream/chunks.m3u8,"Polska – Kraków, kamera 1"
+https://hoktastream2.webcamera.pl/krakow_cam_4c3e37/krakow_cam_4c3e37.stream/playlist.m3u8,"Polska – Kraków, kamera 2"
+https://hoktastream2.webcamera.pl/warszawa_cam_d0fc4d/warszawa_cam_d0fc4d.stream/playlist.m3u8,"Polska – Warszawa, kamera 1"
+https://hoktastream3.webcamera.pl/warszawa_cam_42ced4/warszawa_cam_42ced4.stream/playlist.m3u8,"Polska – Warszawa, kamera 2"
+https://hoktastream4.webcamera.pl/zakopane_cam_cd5b2d/zakopane_cam_cd5b2d.stream/chunks.m3u8,Polska – Zakopane
